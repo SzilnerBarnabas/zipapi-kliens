@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	body {
+		@apply bg-brand-cloud text-brand-deep;
+	}
+}
+
+@layer components {
+	.panel {
+		@apply rounded-2xl border border-brand-mist/70 bg-white/90 shadow-sm ring-1 ring-brand-mist/40 backdrop-blur;
+	}
+
+	.field {
+		@apply rounded-md border-brand-mist text-brand-deep placeholder:text-brand-deep/55 focus:border-brand-accent focus:ring-brand-accent;
+	}
+
+	.btn-accent {
+		@apply rounded-md bg-brand-accent px-3 py-2 font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:brightness-105 active:translate-y-0;
+	}
+
+	.btn-deep {
+		@apply rounded-md bg-brand-deep px-3 py-2 font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-brand-deep/90 active:translate-y-0;
+	}
+}
